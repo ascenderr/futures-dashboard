@@ -1252,5 +1252,16 @@
     "limit_down": 0,
     "flat": 6,
     "signal": ""
+  },
+  {
+    "date": "2026-12-10",
+    "updated_at": "07:23:11",
+    "total": 84,
+    "up": 58,
+    "down": 20,
+    "limit_up": 0,
+    "limit_down": 0,
+    "flat": 6,
+    "signal": ""
   }
 ]
