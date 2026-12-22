@@ -1332,13 +1332,13 @@
   },
   {
     "date": "2026-12-22",
-    "updated_at": "01:51:39",
+    "updated_at": "23:49:08",
     "total": 85,
-    "up": 32,
-    "down": 46,
+    "up": 51,
+    "down": 29,
     "limit_up": 0,
     "limit_down": 0,
-    "flat": 7,
+    "flat": 5,
     "signal": ""
   }
 ]
