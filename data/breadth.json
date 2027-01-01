@@ -1417,5 +1417,16 @@
     "limit_down": 0,
     "flat": 4,
     "signal": "上涨家数过高：64"
+  },
+  {
+    "date": "2027-01-02",
+    "updated_at": "00:36:13",
+    "total": 83,
+    "up": 64,
+    "down": 15,
+    "limit_up": 2,
+    "limit_down": 0,
+    "flat": 4,
+    "signal": "上涨家数过高：64"
   }
 ]
